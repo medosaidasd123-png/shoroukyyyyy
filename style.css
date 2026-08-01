@@ -1,0 +1,623 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    radial-gradient(circle at top,#5b235f,#12001f 60%);
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+
+
+/* Stars Background */
+
+.stars{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    background-image:
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:40px 40px;
+
+    opacity:.2;
+
+    animation:moveStars 20s linear infinite;
+
+    z-index:-1;
+
+}
+
+
+@keyframes moveStars{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(40px);
+    }
+
+}
+
+
+
+
+
+/* Intro */
+
+.intro-screen{
+
+    position:fixed;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #1a0028,
+    #70204f
+    );
+
+    z-index:10;
+
+}
+
+
+
+.intro-box{
+
+    width:90%;
+
+    max-width:500px;
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.3);
+
+    animation:show .8s;
+
+}
+
+
+
+.intro-box h1{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+    color:#ffd6ec;
+
+}
+
+
+
+.intro-box p{
+
+    font-size:20px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+button{
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(45deg,#ff5fa2,#ffb6d9);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+
+
+
+/* Main */
+
+.hidden{
+
+    display:none;
+
+}
+
+
+#main{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:40px 0;
+
+}
+
+
+
+
+
+.hero{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:45px;
+
+    color:#ffd6ec;
+
+}
+
+
+
+.hero p{
+
+    font-size:22px;
+
+}
+
+
+
+
+
+/* Gifts */
+
+
+.gift-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.gift-card{
+
+    width:220px;
+
+    height:220px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+
+    background:
+    rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+
+    border-radius:30px;
+
+
+    cursor:pointer;
+
+
+    transition:.4s;
+
+}
+
+
+
+.gift-card:hover{
+
+    transform:
+    translateY(-15px)
+    rotate(2deg);
+
+    box-shadow:
+    0 20px 40px rgba(255,100,180,.3);
+
+}
+
+
+
+.gift-card:first-letter{
+
+    font-size:60px;
+
+}
+
+
+
+
+
+/* Popup */
+
+
+.popup{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(0,0,0,.7);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:20;
+
+}
+
+
+
+.popup-content{
+
+    width:90%;
+
+    max-width:450px;
+
+    background:
+    rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+
+    padding:35px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+
+
+
+.popup-content span{
+
+    float:right;
+
+    cursor:pointer;
+
+    font-size:30px;
+
+}
+
+
+
+
+
+
+
+/* Photo */
+
+
+.photo-card{
+
+    margin-top:70px;
+
+    text-align:center;
+
+    padding:30px;
+
+
+    background:
+    rgba(255,255,255,.1);
+
+
+    border-radius:30px;
+
+}
+
+
+
+.photo-card img{
+
+    width:280px;
+
+    max-width:90%;
+
+
+    border-radius:25px;
+
+    margin:25px 0;
+
+
+}
+
+
+
+
+
+/* Counter */
+
+
+.counter-section{
+
+    margin-top:70px;
+
+    text-align:center;
+
+}
+
+
+
+.counter{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-top:30px;
+
+}
+
+
+
+.counter div{
+
+
+background:
+rgba(255,255,255,.15);
+
+
+padding:20px;
+
+border-radius:25px;
+
+
+min-width:100px;
+
+
+}
+
+
+
+.counter span{
+
+    font-size:35px;
+
+    color:#ffd6ec;
+
+    font-weight:bold;
+
+}
+
+
+
+.counter p{
+
+    margin-top:5px;
+
+}
+
+
+
+
+
+
+
+/* Final */
+
+
+.final-message{
+
+    margin-top:70px;
+
+    text-align:center;
+
+    padding:40px;
+
+
+    background:
+    rgba(255,255,255,.1);
+
+
+    border-radius:30px;
+
+}
+
+
+
+.final-message p{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+
+
+
+
+
+/* Music */
+
+
+.music-box{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:20px;
+
+    z-index:30;
+
+}
+
+
+
+.music-box button{
+
+    width:55px;
+
+    height:55px;
+
+    padding:0;
+
+}
+
+
+
+
+
+@keyframes show{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:600px){
+
+
+.intro-box h1{
+
+    font-size:35px;
+
+}
+
+
+.hero h1{
+
+    font-size:32px;
+
+}
+
+
+
+.gift-card{
+
+    width:90%;
+
+}
+
+
+.counter div{
+
+    min-width:75px;
+
+}
+
+
+
+.counter span{
+
+    font-size:25px;
+
+}
+
+
+
+.final-message p{
+
+    font-size:18px;
+
+}
+
+
+}
